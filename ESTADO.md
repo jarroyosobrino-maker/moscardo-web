@@ -2,11 +2,8 @@
 
 Fichero generado por `actualizar.py`. No editar a mano.
 
-- **Ultima ejecucion:** 2026-11-27T23:50:13+0100
+- **Ultima ejecucion:** 2026-11-28T21:24:46+0100
 - **Estado:** ok
-- **Ficheros con novedades:** datos.json, moscardo-cantera.json
-- **Partes:** moscardo (ok), futsal (sin-cambios), basket (sin-cambios), cantera (ok)
-- **Ejecucion en GitHub Actions:** https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/46078806401
-
-## Avisos (1)
-- la jornada 14 cambia de fecha: 2026-12-06 -> 2026-12-05. Revisa si hace falta una nota.
+- **Ficheros con novedades:** spinola-resultados.json, spinola-baloncesto.json, moscardo-cantera.json
+- **Partes:** moscardo (sin-cambios), futsal (ok), basket (ok), cantera (ok)
+- **Ejecucion en GitHub Actions:** https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/46186089798
