@@ -1,20 +1,16 @@
 {
- "ts": "2026-12-01T03:47:33+0100",
- "estado": "ok",
- "cambios": [
-  "spinola-resultados.json",
-  "spinola-baloncesto.json",
-  "moscardo-cantera.json"
- ],
+ "ts": "2026-12-01T05:51:10+0100",
+ "estado": "sin-cambios",
+ "cambios": [],
  "partes": {
   "moscardo": "sin-cambios",
-  "futsal": "ok",
-  "basket": "ok",
-  "cantera": "ok"
+  "futsal": "sin-cambios",
+  "basket": "sin-cambios",
+  "cantera": "sin-cambios"
  },
  "avisos": [],
  "fallos": [],
- "url": "https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/46563395524",
- "run": "46563395524",
+ "url": "https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/46578460811",
+ "run": "46578460811",
  "disparo": "schedule"
 }
