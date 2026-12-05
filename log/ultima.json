@@ -1,18 +1,16 @@
 {
- "ts": "2026-12-05T21:46:31+0100",
- "estado": "ok",
- "cambios": [
-  "moscardo-cantera.json"
- ],
+ "ts": "2026-12-05T22:59:24+0100",
+ "estado": "sin-cambios",
+ "cambios": [],
  "partes": {
   "moscardo": "sin-cambios",
   "futsal": "sin-cambios",
   "basket": "sin-cambios",
-  "cantera": "ok"
+  "cantera": "sin-cambios"
  },
  "avisos": [],
  "fallos": [],
- "url": "https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/47567088978",
- "run": "47567088978",
+ "url": "https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/47574082019",
+ "run": "47574082019",
  "disparo": "schedule"
 }
