@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T21:47:21+0100",
+ "ts": "2026-12-06T23:02:45+0100",
  "estado": "sin-cambios",
  "cambios": [],
  "partes": {
@@ -10,7 +10,7 @@
  },
  "avisos": [],
  "fallos": [],
- "url": "https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/47699535460",
- "run": "47699535460",
+ "url": "https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/47707234077",
+ "run": "47707234077",
  "disparo": "schedule"
 }
