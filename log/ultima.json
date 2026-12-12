@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-11T08:14:49+0100",
- "estado": "ok",
+ "ts": "2026-12-12T08:14:08+0100",
+ "estado": "parcial",
  "cambios": [
   "moscardo-cantera.json"
  ],
@@ -11,8 +11,14 @@
   "cantera": "ok"
  },
  "avisos": [],
- "fallos": [],
- "url": "https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/48734415828",
- "run": "48734415828",
+ "fallos": [
+  "fs-tercera-division: la RFFM no devolvio standings para OrderedDict({'temporada': '22', 'competicion': '26738221', 'grupo': '26771029', 'tipojuego': '3'}). Conservo los datos publicados.",
+  "fs-primera-juvenil: la RFFM no devolvio standings para OrderedDict({'temporada': '22', 'competicion': '26738228', 'grupo': '28011290', 'tipojuego': '3'}). Conservo los datos publicados.",
+  "infantil-b: la RFFM no devolvio standings para OrderedDict({'temporada': '22', 'competicion': '26738324', 'grupo': '26738352', 'tipojuego': '1'}). Conservo los datos publicados.",
+  "infantil-c: la RFFM no devolvio la ficha del equipo 3361161. Conservo los datos publicados.",
+  "alevin-a-f11: la RFFM no devolvio standings para OrderedDict({'temporada': '22', 'competicion': '26737859', 'grupo': '27325582', 'tipojuego': '1'}). Conservo los datos publicados."
+ ],
+ "url": "https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/48945325425",
+ "run": "48945325425",
  "disparo": "schedule"
 }
