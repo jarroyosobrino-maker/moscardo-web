@@ -2,8 +2,8 @@
 
 Fichero generado por `actualizar.py`. No editar a mano.
 
-- **Ultima ejecucion:** 2026-12-13T05:45:44+0100
-- **Estado:** ok
-- **Ficheros con novedades:** spinola-resultados.json, spinola-baloncesto.json, moscardo-cantera.json
-- **Partes:** moscardo (sin-cambios), futsal (ok), basket (ok), cantera (ok)
-- **Ejecucion en GitHub Actions:** https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/49068027860
+- **Ultima ejecucion:** 2026-12-13T06:43:10+0100
+- **Estado:** sin-cambios
+- **Ficheros con novedades:** ninguno
+- **Partes:** moscardo (sin-cambios), futsal (sin-cambios), basket (sin-cambios), cantera (sin-cambios)
+- **Ejecucion en GitHub Actions:** https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/49072790303
