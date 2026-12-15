@@ -893,9 +893,9 @@ CLUBES_CANTERA = {"1008": "C.D. Colonia Moscardó",
 # Equipos con pagina en la web HTML. El primer equipo (85) no va aqui: tiene
 # sus propias paginas y sale de datos.json. El orden manda en la web.
 # tj = tipo de juego (1 futbol 11, 2 futbol 7). grupo vacio = aun sin grupo.
-def _c(slug, nombre, seccion, cod, comp, grupo, tj):
+def _c(slug, nombre, seccion, cod, comp, grupo, tj, sin_marcador=False):
     return dict(slug=slug, nombre=nombre, seccion=seccion, codequipo=cod,
-                competicion=comp, grupo=grupo, tipojuego=tj)
+                competicion=comp, grupo=grupo, tipojuego=tj, sin_marcador=sin_marcador)
 
 CANTERA = [
     _c("moscardo-b", "Moscardó B", "Aficionado", "466796", "26737701", "26737704", "1"),
@@ -920,14 +920,16 @@ CANTERA = [
     _c("benjamin-c", "Benjamín C", "Benjamín", "1109391", "26737943", "27602058", "2"),
     _c("prebenjamin-a", "Prebenjamín A", "Prebenjamín", "345241", "26738167", "26738181", "2"),
     _c("prebenjamin-b", "Prebenjamín B", "Prebenjamín", "15283754", "26797573", "28156868", "2"),
+    # Debutantes: liga sin clasificacion ni resultados (las actas salen siempre 0-0). Solo
+    # calendario y jugadores: los marcadores se guardan vacios y el JSON lleva "sin_marcador".
+    _c("debutantes", "Debutantes", "Debutantes", "10336705", "26738029", "28766865", "2", sin_marcador=True),
     _c("juvenil-femenino", "Juvenil Femenino", "Femenino", "26729858", "26737881", "26737886", "1"),
     _c("alevin-femenino", "Alevín Femenino", "Femenino", "26729857", "26738071", "26738116", "2"),
     _c("benjamin-femenino", "Benjamín Femenino", "Femenino", "26729859", "26737943", "27602058", "2"),
 ]
 
 # Codigos que estan en la ficha del club pero no tienen pagina, a proposito.
-SIN_PAGINA = {"85": "primer equipo (va en datos.json)",
-              "10336705": "debutante (sin competicion)"}
+SIN_PAGINA = {"85": "primer equipo (va en datos.json)"}
 
 DESCANSO = re.compile(r"no asignado|descansa", re.I)
 
@@ -1023,6 +1025,8 @@ def equipo_cantera(rffm, cfg):
                     continue
                 gl = str(m.get("goles_casa", "")).strip()
                 gv = str(m.get("goles_visitante", "")).strip()
+                if cfg.get("sin_marcador"):
+                    gl = gv = ""
                 partidos.append([
                     int(j.get("codjornada") or 0), iso(m.get("fecha")) or "",
                     (m.get("hora") or "").strip(), (m.get("campo") or "").strip(),
@@ -1039,6 +1043,9 @@ def equipo_cantera(rffm, cfg):
     # 'Equipo Fuera (No asignado)' es una jornada de descanso, no un partido
     pen = [p for p in partidos if p[8] is None and not DESCANSO.search(
         "%s %s" % (p[4] or "", p[5] or ""))]
+    if cfg.get("sin_marcador"):             # sin marcadores: el proximo es el primero por fecha
+        pen = [p for p in pen if (p[1] or "") >= hoy().isoformat()]
+        tabla = []
     return OrderedDict([
         ("slug", cfg["slug"]), ("nombre", cfg["nombre"]), ("seccion", cfg["seccion"]),
         ("codequipo", cod), ("categoria", (f.get("categoria") or "").strip()),
@@ -1050,7 +1057,7 @@ def equipo_cantera(rffm, cfg):
         ("tecnicos", tecnicos), ("jugadores", jugadores),
         ("tabla", tabla), ("partidos", partidos),
         ("proximo", pen[0] if pen else None), ("total_jugados", len(jug)),
-    ])
+    ] + ([("sin_marcador", True)] if cfg.get("sin_marcador") else []))
 
 
 def revisa_clubes(rffm):
