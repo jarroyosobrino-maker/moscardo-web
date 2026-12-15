@@ -1,16 +1,21 @@
 {
- "ts": "2026-12-15T12:40:00+0100",
- "estado": "sin-cambios",
- "cambios": [],
+ "ts": "2026-12-15T17:07:57+0100",
+ "estado": "parcial",
+ "cambios": [
+  "moscardo-cantera.json"
+ ],
  "partes": {
   "moscardo": "sin-cambios",
   "futsal": "sin-cambios",
   "basket": "sin-cambios",
-  "cantera": "sin-cambios"
+  "cantera": "ok"
  },
  "avisos": [],
- "fallos": [],
- "url": "https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/49530603947",
- "run": "49530603947",
- "disparo": "schedule"
+ "fallos": [
+  "moscardo-c: la RFFM no devolvio la ficha del equipo 6796354. Conservo los datos publicados.",
+  "alevin-femenino: la RFFM no devolvio la ficha del equipo 26729857. Conservo los datos publicados."
+ ],
+ "url": "https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/49583531297",
+ "run": "49583531297",
+ "disparo": "workflow_dispatch"
 }
