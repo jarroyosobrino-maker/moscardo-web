@@ -1,19 +1,25 @@
 {
- "ts": "2026-12-18T20:08:46+0100",
- "estado": "ok",
+ "ts": "2026-12-19T00:02:06+0100",
+ "estado": "parcial",
  "cambios": [
-  "spinola-resultados.json",
   "moscardo-cantera.json"
  ],
  "partes": {
   "moscardo": "sin-cambios",
-  "futsal": "ok",
+  "futsal": "sin-cambios",
   "basket": "sin-cambios",
   "cantera": "ok"
  },
  "avisos": [],
- "fallos": [],
- "url": "https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/50367676303",
- "run": "50367676303",
+ "fallos": [
+  "alevin-b: la RFFM no devolvio calendar para {'temporada': '22', 'competicion': '26738141', 'grupo': '26738153', 'tipojuego': '2', 'equipo': '334070'}. Conservo los datos publicados.",
+  "alevin-c: la RFFM no devolvio calendar para {'temporada': '22', 'competicion': '26738071', 'grupo': '26738116', 'tipojuego': '2', 'equipo': '15283757'}. Conservo los datos publicados.",
+  "prebenjamin-b: la RFFM no devolvio la ficha del equipo 15283754. Conservo los datos publicados.",
+  "debutantes: la RFFM no devolvio la ficha del equipo 10336705. Conservo los datos publicados.",
+  "alevin-femenino: la RFFM no devolvio la ficha del equipo 26729857. Conservo los datos publicados.",
+  "benjamin-femenino: la RFFM no devolvio la ficha del equipo 26729859. Conservo los datos publicados."
+ ],
+ "url": "https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/50405872802",
+ "run": "50405872802",
  "disparo": "schedule"
 }
