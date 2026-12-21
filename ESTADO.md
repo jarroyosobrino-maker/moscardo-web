@@ -2,8 +2,11 @@
 
 Fichero generado por `actualizar.py`. No editar a mano.
 
-- **Ultima ejecucion:** 2026-12-20T23:39:13+0100
+- **Ultima ejecucion:** 2026-12-21T22:13:46+0100
 - **Estado:** ok
-- **Ficheros con novedades:** moscardo-cantera.json
-- **Partes:** moscardo (sin-cambios), futsal (sin-cambios), basket (sin-cambios), cantera (ok)
-- **Ejecucion en GitHub Actions:** https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/50689493326
+- **Ficheros con novedades:** datos.json, spinola-resultados.json, spinola-baloncesto.json, moscardo-cantera.json
+- **Partes:** moscardo (ok), futsal (ok), basket (ok), cantera (ok)
+- **Ejecucion en GitHub Actions:** https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/50900024085
+
+## Avisos (1)
+- el goleador 'Silva M' no aparece en la plantilla oficial; uso el nombre de Flashscore.
