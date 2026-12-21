@@ -1,23 +1,16 @@
 {
- "ts": "2026-12-21T22:13:46+0100",
- "estado": "ok",
- "cambios": [
-  "datos.json",
-  "spinola-resultados.json",
-  "spinola-baloncesto.json",
-  "moscardo-cantera.json"
- ],
+ "ts": "2026-12-21T23:11:48+0100",
+ "estado": "sin-cambios",
+ "cambios": [],
  "partes": {
-  "moscardo": "ok",
-  "futsal": "ok",
-  "basket": "ok",
-  "cantera": "ok"
+  "moscardo": "sin-cambios",
+  "futsal": "sin-cambios",
+  "basket": "sin-cambios",
+  "cantera": "sin-cambios"
  },
- "avisos": [
-  "el goleador 'Silva M' no aparece en la plantilla oficial; uso el nombre de Flashscore."
- ],
+ "avisos": [],
  "fallos": [],
- "url": "https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/50900024085",
- "run": "50900024085",
+ "url": "https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/50911016702",
+ "run": "50911016702",
  "disparo": "schedule"
 }
