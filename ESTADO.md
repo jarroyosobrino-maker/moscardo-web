@@ -2,8 +2,8 @@
 
 Fichero generado por `actualizar.py`. No editar a mano.
 
-- **Ultima ejecucion:** 2026-12-28T00:04:37+0100
+- **Ultima ejecucion:** 2026-12-28T23:49:41+0100
 - **Estado:** sin-cambios
 - **Ficheros con novedades:** ninguno
 - **Partes:** moscardo (sin-cambios), futsal (sin-cambios), basket (sin-cambios), cantera (sin-cambios)
-- **Ejecucion en GitHub Actions:** https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/52185165147
+- **Ejecucion en GitHub Actions:** https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/52402176214
