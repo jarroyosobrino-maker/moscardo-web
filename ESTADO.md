@@ -2,14 +2,14 @@
 
 Fichero generado por `actualizar.py`. No editar a mano.
 
-- **Ultima ejecucion:** 2026-12-29T22:36:02+0100
+- **Ultima ejecucion:** 2026-12-30T22:00:50+0100
 - **Estado:** parcial
-- **Ficheros con novedades:** spinola-baloncesto.json
-- **Partes:** moscardo (fallo), futsal (sin-cambios), basket (ok), cantera (sin-cambios)
-- **Ejecucion en GitHub Actions:** https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/52616987292
+- **Ficheros con novedades:** ninguno
+- **Partes:** moscardo (fallo), futsal (sin-cambios), basket (sin-cambios), cantera (sin-cambios)
+- **Ejecucion en GitHub Actions:** https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/52837260882
 
 ## Avisos (1)
-- no pude leer la ficha del club 1008: 403 Client Error: Forbidden for url: https://www.rffm.es/_next/data/GeSl2ExNN2IQEoKiY8Zvc/fichaclub/1008.json
+- no pude leer la ficha del club 1008: 403 Client Error: Forbidden for url: https://www.rffm.es/_next/data/74HnvyDIsfor1CaL5_2j3/fichaclub/1008.json
 
 ## Fallos (31)
 - parte A (Moscardo): la RFFM no devolvio calendar para {'temporada': '22', 'competicion': '26738226', 'grupo': '26738227', 'tipojuego': '1', 'equipo': '85'}
