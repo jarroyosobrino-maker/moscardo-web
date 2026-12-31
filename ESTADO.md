@@ -2,11 +2,11 @@
 
 Fichero generado por `actualizar.py`. No editar a mano.
 
-- **Ultima ejecucion:** 2026-12-30T22:00:50+0100
+- **Ultima ejecucion:** 2026-12-31T22:09:17+0100
 - **Estado:** parcial
 - **Ficheros con novedades:** ninguno
 - **Partes:** moscardo (fallo), futsal (sin-cambios), basket (sin-cambios), cantera (sin-cambios)
-- **Ejecucion en GitHub Actions:** https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/52837260882
+- **Ejecucion en GitHub Actions:** https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/53037243961
 
 ## Avisos (1)
 - no pude leer la ficha del club 1008: 403 Client Error: Forbidden for url: https://www.rffm.es/_next/data/74HnvyDIsfor1CaL5_2j3/fichaclub/1008.json

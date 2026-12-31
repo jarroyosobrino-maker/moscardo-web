@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-30T22:00:50+0100",
+ "ts": "2026-12-31T22:09:17+0100",
  "estado": "parcial",
  "cambios": [],
  "partes": {
@@ -44,7 +44,7 @@
   "alevin-femenino: la RFFM no devolvio la ficha del equipo 26729857. Conservo los datos publicados.",
   "benjamin-femenino: la RFFM no devolvio la ficha del equipo 26729859. Conservo los datos publicados."
  ],
- "url": "https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/52837260882",
- "run": "52837260882",
+ "url": "https://github.com/jarroyosobrino-maker/moscardo-web/actions/runs/53037243961",
+ "run": "53037243961",
  "disparo": "schedule"
 }
